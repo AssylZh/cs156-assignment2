@@ -9,7 +9,7 @@ Predict **clear vs. not clear** weather from my own outdoor photos. Labels come 
 The photos contain exact GPS locations, so they are not in this repo. They are in a Google Drive file (a zip) shared with the instructor (Prof. Watson) only: **https://drive.google.com/file/d/1JYn37gTuuukVK8gI_Cea-rnaHtqn7zVa/view?usp=sharing**
 
 1. Put that zip in your own Google Drive, in `My Drive`, named `cs156-1-001.zip`.
-2. Open `weather_from_photos.ipynb` in Colab with a **GPU runtime**.
+2. Open `weather_from_photos_(2).ipynb` in Colab with a **GPU runtime**.
 3. Run it top to bottom. Outputs are saved to `MyDrive/cs156_weather/`.
 
 The notebook is stored with its outputs, so the results can be read without re-running it. `labels.csv` (location rounded to about 11 km) is not included; the notebook rebuilds it from the photos.
