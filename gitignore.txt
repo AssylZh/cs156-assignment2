@@ -1,0 +1,9 @@
+photos/
+*.zip
+labels.csv
+weather_cache.json
+images224.npy
+*.npy
+*.npz
+.DS_Store
+.ipynb_checkpoints/
